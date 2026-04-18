@@ -91,7 +91,7 @@ var documents = new List<ServiceRequestDocument>
     new() { Id=5,  Description="Electricity not connected to new villa unit 4B",                  Category="UtilityConnection", Status="Resolved",  SubmittedDate=DateTime.Now.AddDays(-10) },
     new() { Id=6,  Description="Dead rats found in basement parking area",                         Category="PestControl",       Status="Open",      SubmittedDate=DateTime.Now.AddDays(-1)  },
     new() { Id=7,  Description="Water pipe leaking in building corridor",                          Category="UtilityConnection", Status="Open",      SubmittedDate=DateTime.Now.AddDays(-4)  },
-    new() { Id=8,  Description="Illegal dumping of construction waste near villa",                 Category="WasteRemoval",      Status="Open",      SubmittedDate=DateTime.Now.AddDays(-6)  },
+    new() { Id=8,  Description="Illegal dumping of construction waste near villa",                 Category="WasteRemoval",      Status="Close",      SubmittedDate=DateTime.Now.AddDays(-6)  },
     new() { Id=9,  Description="Speeding fine unpaid from Al Reem Island camera",                 Category="ParkingFines",      Status="Open",      SubmittedDate=DateTime.Now.AddDays(-7)  },
     new() { Id=10, Description="SALIK toll charges disputed by villa owner",                       Category="ParkingFines",      Status="Pending",   SubmittedDate=DateTime.Now.AddDays(-3)  },
     new() { Id=11, Description="Building permit required for extension on villa in Khalidiyah",    Category="BuildingPermit",    Status="Open",      SubmittedDate=DateTime.Now.AddDays(-14) },
