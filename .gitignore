@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+
+# User secrets and local config
+appsettings.Development.json
+*.user
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment files
+.env
+*.env
