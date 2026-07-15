@@ -145,7 +145,7 @@ public async Task<string> ClassifyComplaint(string complaint)
 }
 ```
 
-Result: "black mamba and cobra mating in my washroom" → `PestControl` ✓
+
 
 ### 5. Never return raw objects with embeddings to the LLM
 
